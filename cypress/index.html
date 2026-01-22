@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cypress Complex DOM Playground</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    section {
+      border: 2px solid #ccc;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      border: 1px dashed #999;
+      padding: 10px;
+      margin-top: 10px;
+    }
+
+    .actions button {
+      margin-right: 5px;
+      padding: 6px 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table, th, td {
+      border: 1px solid #333;
+    }
+
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Page Main Title -->
+  <h1>Main Dashboard</h1>
+
+  <!-- Section 1 -->
+  <section data-cy="profile-section">
+    <h1>User Profile</h1>
+    <h2>Personal Information</h2>
+
+    <div class="card">
+      <p class="username">Name: Renad</p>
+      <p class="email">Email: test@test.com</p>
+    </div>
+
+    <div class="actions">
+      <button class="btn-save" data-cy="save-profile">Save</button>
+      <button class="btn-cancel">Cancel</button>
+    </div>
+  </section>
+
+  <!-- Section 2 -->
+  <section data-cy="settings-section">
+    <h1>Settings</h1>
+    <h2>Security</h2>
+    <h3>Password Settings</h3>
+
+    <form>
+      <label>
+        Old Password
+        <input type="password" id="old-password" />
+      </label>
+
+      <label>
+        New Password
+        <input type="password" id="new-password" />
+      </label>
+
+      <button data-cy="change-password">Change Password</button>
+    </form>
+  </section>
+
+  <!-- Section 3 -->
+  <section data-cy="reports-section">
+    <h1>Reports</h1>
+
+    <ul data-cy="report-list">
+      <li class="report-item">Daily Report</li>
+      <li class="report-item">Weekly Report</li>
+      <li class="report-item">Monthly Report</li>
+    </ul>
+  </section>
+
+  <!-- Section 4 -->
+  <section data-cy="table-section">
+    <h1>Users Table</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Renad</td>
+          <td>QA</td>
+          <td>Active</td>
+        </tr>
+        <tr>
+          <td>Sarah</td>
+          <td>Admin</td>
+          <td>Inactive</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h1>Footer Title</h1>
+    <a href="#" data-cy="logout-link">Logout</a>
+  </footer>
+
+</body>
+</html>
